@@ -1,4 +1,7 @@
 # Warmachine-cosplay
+
+other pages see sidebar ----->
+
 ## intro
 
 cosplay buildlog of the Ironman 2 version of warmachine\
