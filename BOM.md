@@ -7,12 +7,18 @@ items marked as n/a I had laying around, so didn't look for a place to buy
 | gloves     | ..                                                    |                                     |
 | servo      | ..                                                    |                                     |
 | filament   | [sunlu](https://www.sunlu.com/en-fr/products/10kg-wholesale-recycled-filament-petg-3d-printer-filament-1kg-roll) |
-| esp32/8266 | n/a                                                   |                                     |
+| esp32/8266 | [aliexpress](https://nl.aliexpress.com/item/1005001622060527.html)|                         |
 | led_eyes   | [aliexpress](https://nl.aliexpress.com/item/4001313545899.html)                             |                                     
 | arm display   | [aliexpress](https://nl.aliexpress.com/item/1005007800543502.html) |                     |
 | smoke kits | [costronica](https://costronica.com/en-nl/product/costronica-pocket-smoke-toggle) | 5 pieces, and some connectors for them |
 | arc reactor led   | [aliexpress](https://www.aliexpress.com/item/1005007582170492.html)|                 |
 | diffusion layer of broken lcd panel   | N/A  | used for hand repulsors, and the chest arc reactor|
+| transistors   | N/A  | |
+| wire   | N/A  | |
+| batteries | N/A  | |
+| battery protect board | N/A  | |
+| 18650 holder | N/A  | |
+| current controlled buck converters | [aliexpress](https://nl.aliexpress.com/item/1005004587362809.html)| |
 
 ## minigun
 | Item       | Link                                                  | Note                                |
