@@ -24,3 +24,13 @@ items marked as n/a I had laying around, so didn't look for a place to buy
 | barrel_led           | ..                                     |                                     |
 | random old motor shaft   | n/a  |                             |
 | pvc pipe 16mm   | [hubo](https://www.hubo.be/nl/p/buis-16mm-3m-pvc-grijs/318167/)  |                             |
+
+## Paints
+| Item       | Link                                                  | Note                                |
+|------------|-------------------------------------------------------|-------------------------------------|
+| filler/primer        | ..                                     |                                     |
+| Alclad aluminium     | [cosplayshop](https://cosplayshop.be/en/product-category/primers-and-paints/alclad-ii/)|
+| Alclad Black Gloss   | [cosplayshop](https://cosplayshop.be/en/product-category/primers-and-paints/alclad-ii/)|         
+| alclad Gunmetal      | [cosplayshop](https://cosplayshop.be/en/product-category/primers-and-paints/alclad-ii/)|      
+| Alclad Aqua Gloss (sealer) | [cosplayshop](https://cosplayshop.be/en/product-category/primers-and-paints/alclad-ii/)|      
+| Aceton        | ..                                     | prepping the pvc to take primer |
