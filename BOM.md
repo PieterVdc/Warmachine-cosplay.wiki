@@ -6,10 +6,9 @@ items marked as n/a I had laying around, so didn't look for a place to buy
 |------------|-------------------------------------------------------|-------------------------------------|
 | gloves     | ..                                                    |                                     |
 | servo      | ..                                                    |                                     |
-| filament   | [sunlu](https://www.sunlu.com/en-fr/products/10kg-wholesale-recycled-filament-petg-3d-printer-filament-1kg-roll)                                                  |                                     |
-| paint      | ..                                                    |                                     |
+| filament   | [sunlu](https://www.sunlu.com/en-fr/products/10kg-wholesale-recycled-filament-petg-3d-printer-filament-1kg-roll) |
 | esp32/8266 | n/a                                                   |                                     |
-| led_eyes   | [aliexpress](https://nl.aliexpress.com/item/4001313545899.html)                                                    |                                     |
+| led_eyes   | [aliexpress](https://nl.aliexpress.com/item/4001313545899.html)                             |                                     
 | arm display   | [aliexpress](https://nl.aliexpress.com/item/1005007800543502.html) |                     |
 | smoke kits | [costronica](https://costronica.com/en-nl/product/costronica-pocket-smoke-toggle) | 5 pieces, and some connectors for them |
 | arc reactor led   | [aliexpress](https://www.aliexpress.com/item/1005007582170492.html)|                 |
@@ -18,9 +17,9 @@ items marked as n/a I had laying around, so didn't look for a place to buy
 | Item       | Link                                                  | Note                                |
 |------------|-------------------------------------------------------|-------------------------------------|
 | motor                | n/a                                    |                                     |
-| timing belt          | ..                                     |                                     |
-| timing belt pulley   | ..                                     |                                     |
-| bearing balls        | ..                                     |                                     |
+| timing belt          | aliexpresshttps://nl.aliexpress.com/item/1005005603211609.html)                                     |                                     
+| timing belt pulley   | [aliexpress](https://nl.aliexpress.com/item/1005005779406807.html)                                     |                                     |
+| bearing balls        | [amazon](https://www.amazon.de/-/en/dp/B0D316DPNZ?ref=ppx_yo2ov_dt_b_fed_asin_title)                                    |                                     |
 | barrel_led           | ..                                     |                                     |
 | random old motor shaft   | n/a  |                             |
 | pvc pipe 16mm   | [hubo](https://www.hubo.be/nl/p/buis-16mm-3m-pvc-grijs/318167/)  |                             |
