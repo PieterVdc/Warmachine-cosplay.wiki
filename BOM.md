@@ -12,6 +12,7 @@ items marked as n/a I had laying around, so didn't look for a place to buy
 | arm display   | [aliexpress](https://nl.aliexpress.com/item/1005007800543502.html) |                     |
 | smoke kits | [costronica](https://costronica.com/en-nl/product/costronica-pocket-smoke-toggle) | 5 pieces, and some connectors for them |
 | arc reactor led   | [aliexpress](https://www.aliexpress.com/item/1005007582170492.html)|                 |
+| diffusion layer of broken lcd panel   | N/A  | used for hand repulsors, and the chest arc reactor|
 
 ## minigun
 | Item       | Link                                                  | Note                                |
