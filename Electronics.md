@@ -11,7 +11,7 @@ The main esp that contains all the logic
 | arm L      | repulsor in hand, + thruster        |
 | arm R      | " + control panel with buttons and screen |
 | leg L & R  | thrusters     |
-| Back       | 2 thrusters, and the linear actuator for the    |
+| Back       | 2 thrusters, and the linear actuator for the [[Minigun]]   |
 | Helmet  | Led eyes, servos for opening, and a chin button to do stuff based on selected mode     |
 | Minigun  | all [[Minigun]] features, except for the linear actuator in the back    |
 | Ex-wife  | all [[Ex-wife]] features   |
