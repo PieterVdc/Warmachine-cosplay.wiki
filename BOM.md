@@ -24,7 +24,7 @@ items marked as n/a I had laying around, so didn't look for a place to buy
 | Item       | Link                                                  | Note                                |
 |------------|-------------------------------------------------------|-------------------------------------|
 | motor                | n/a                                    |                                     |
-| timing belt          | aliexpresshttps://nl.aliexpress.com/item/1005005603211609.html)                                     |                                     
+| timing belt          | [aliexpress](https://nl.aliexpress.com/item/1005005603211609.html)                                     |                                     
 | timing belt pulley   | [aliexpress](https://nl.aliexpress.com/item/1005005779406807.html)                                     |                                     |
 | bearing balls        | [amazon](https://www.amazon.de/-/en/dp/B0D316DPNZ?ref=ppx_yo2ov_dt_b_fed_asin_title)                                    |                                     |
 | barrel_led           | ..                                     |                                     |
