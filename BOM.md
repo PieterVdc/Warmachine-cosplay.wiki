@@ -40,3 +40,36 @@ items marked as n/a I had laying around, so didn't look for a place to buy
 | alclad Gunmetal      | [cosplayshop](https://cosplayshop.be/en/product-category/primers-and-paints/alclad-ii/)|      
 | Alclad Aqua Gloss (sealer) | [cosplayshop](https://cosplayshop.be/en/product-category/primers-and-paints/alclad-ii/)|      
 | Aceton        | ..                                     | prepping the pvc to take primer |
+| Tamiya LP-60 NATO Black - Matt - Lacquer Paint - 10ml | https://www.most-models.com/ |
+| Tamiya 87194 LP Lacquer Thinner Retarder 250ml | https://www.most-models.com/ |
+| AMMO MIG 2312 A-Stand Jet Exhaust - Metallic - 30ml | https://www.most-models.com/ |
+| Tamiya LP-39 Racing White - Gloss - Lacquer Paint - 10ml | https://www.most-models.com/ |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
